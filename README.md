@@ -1,2 +1,8 @@
 # Analisis_Numerico_Proyecto
-Contendra el codigo para el proyecto de analisis numerico
+
+Este repositorio contiene el código para un proyecto de Gauss-Seidel.
+
+## Integrantes
+
+- Franco Furfuri
+- Matías Zarzur
